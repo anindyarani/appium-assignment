@@ -13,7 +13,7 @@ import java.time.Duration;
 
 import static core.DriverManager.driver;
 
-public class LoginTest extends tests.BaseTest {
+public class E2ETest extends tests.BaseTest {
     @Test
     public void e2eFlow() {
         // Use for: go to login page entrypoint
